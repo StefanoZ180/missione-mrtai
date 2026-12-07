@@ -1242,7 +1242,7 @@
                     <path d="M18 0 C22 25, 38 15, 36 39" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round"/>
                     <path d="M34 0 C30 20, 48 22, 46 37" stroke="#64748b" stroke-width="2.5" stroke-linecap="round"/>
                   </svg>
-                  <p class="text-xs text-purple-300/80">Intreccio di cavi telefonici penzolanti accanto al portone blindato...</p>
+                  <p class="text-xs text-purple-300/80">La telefonata è frammentata negli interfoni...provate a ricostruirla. Attenti, alcuni frammenti vengono da altre telefonate! </p>
                 </div>
                 <button
                   type="button"
@@ -1309,13 +1309,13 @@
               </div>
               <div class="px-4 py-3 rounded-2xl bg-amber-500/15 border border-amber-400/40 text-center">
                 <span class="block text-[11px] font-mono uppercase tracking-wider text-amber-300/80 mb-1">Ordine sequenza</span>
-                <span class="text-base sm:text-lg font-mono font-extrabold text-amber-200 tracking-wide">App., Tur, App, Tur</span>
+                <span class="text-base sm:text-lg font-mono font-extrabold text-amber-200 tracking-wide">Mettete in ordine le emozioni in base alla conversazione ricreata!</span>
               </div>
               <ul class="text-xs sm:text-sm space-y-2.5 font-mono bg-black/35 p-4 rounded-2xl border border-amber-400/25">
-                <li><strong class="text-tai-cyan">SLOT α</strong> = App. <span class="text-amber-200/70">(Inizio)</span></li>
-                <li><strong class="text-tai-cyan">SLOT β</strong> = Tur <span class="text-amber-200/70">(Inizio)</span></li>
-                <li><strong class="text-tai-cyan">SLOT γ</strong> = App <span class="text-amber-200/70">(Fine)</span></li>
-                <li><strong class="text-tai-cyan">SLOT δ</strong> = Tur <span class="text-amber-200/70">(Fine)</span></li>
+                <li><strong class="text-tai-cyan">SLOT α</strong> = Appellante <span class="text-amber-200/70">(Inizio)</span></li>
+                <li><strong class="text-tai-cyan">SLOT β</strong> = Turnista <span class="text-amber-200/70">(Inizio)</span></li>
+                <li><strong class="text-tai-cyan">SLOT γ</strong> = Appellante <span class="text-amber-200/70">(Fine)</span></li>
+                <li><strong class="text-tai-cyan">SLOT δ</strong> = Turnista <span class="text-amber-200/70">(Fine)</span></li>
               </ul>
             </div>
           </div>
@@ -1838,6 +1838,7 @@
                 <li>✦ Da una stella si passa solo a una stella unita da una linea.</li>
                 <li>✦ La gabbia si chiude solo se l'ultima stella è unita alla prima.</li>
                 <li>✦ Non tutte le stelle appartengono alla gabbia: alcune sono trappole del Dr. NoVox.</li>
+                <li>✦ Che parola potrà intrappolare il Dr.NoVox?</li>
               </ul>
               <div id="next-star-choices-pills" class="flex flex-wrap gap-2"></div>
             </div>
@@ -3039,7 +3040,7 @@
       const barEl = document.getElementById(`intercom-bar-${id}`);
       const noiseEl = document.getElementById(`intercom-noise-${id}`);
       const hasCustomMp3 = Boolean(customIntercomAudioUrls[id]);
-      const revealDurationMs = 2000;
+      const revealDurationMs = 3000;
 
       if (textEl) {
         textEl.textContent = item.transcript;
