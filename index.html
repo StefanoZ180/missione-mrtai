@@ -2845,7 +2845,7 @@
       {
         id: 'B',
         title: 'Interfono B',
-        transcript: '«Grazie per questo consiglio» - «Ti ringrazio, saperti vicino mi fa stare già meglio. » — [SCARICA] — «Non mi stai disturbando affatto»',
+        transcript: '«Grazie per questo consiglio» - «Ti ringrazio, saperti vicino mi fa stare già meglio. » — «Non mi stai disturbando affatto»',
       },
       {
         id: 'C',
@@ -3040,7 +3040,7 @@
       const barEl = document.getElementById(`intercom-bar-${id}`);
       const noiseEl = document.getElementById(`intercom-noise-${id}`);
       const hasCustomMp3 = Boolean(customIntercomAudioUrls[id]);
-      const revealDurationMs = 3000;
+      const revealDurationMs = 2000;
 
       if (textEl) {
         textEl.textContent = item.transcript;
