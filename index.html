@@ -1317,10 +1317,10 @@
                 <span class="text-base sm:text-lg font-mono font-extrabold text-amber-200 tracking-wide">Mettete in ordine le emozioni in base alla conversazione ricreata!</span>
               </div>
               <ul class="text-xs sm:text-sm space-y-2.5 font-mono bg-black/35 p-4 rounded-2xl border border-amber-400/25">
-                <li><strong class="text-tai-cyan">SLOT α</strong> = Appellante <span class="text-amber-200/70">(Inizio)</span></li>
-                <li><strong class="text-tai-cyan">SLOT β</strong> = Turnista <span class="text-amber-200/70">(Inizio)</span></li>
-                <li><strong class="text-tai-cyan">SLOT γ</strong> = Appellante <span class="text-amber-200/70">(Fine)</span></li>
-                <li><strong class="text-tai-cyan">SLOT δ</strong> = Turnista <span class="text-amber-200/70">(Fine)</span></li>
+                <li><strong class="text-tai-cyan">SLOT 1</strong> = Appellante <span class="text-amber-200/70">(Inizio)</span></li>
+                <li><strong class="text-tai-cyan">SLOT 2</strong> = Turnista <span class="text-amber-200/70">(Inizio)</span></li>
+                <li><strong class="text-tai-cyan">SLOT 3</strong> = Appellante <span class="text-amber-200/70">(Fine)</span></li>
+                <li><strong class="text-tai-cyan">SLOT 4</strong> = Turnista <span class="text-amber-200/70">(Fine)</span></li>
               </ul>
             </div>
           </div>
@@ -3045,7 +3045,7 @@
       const barEl = document.getElementById(`intercom-bar-${id}`);
       const noiseEl = document.getElementById(`intercom-noise-${id}`);
       const hasCustomMp3 = Boolean(customIntercomAudioUrls[id]);
-      const revealDurationMs = 2000;
+      const revealDurationMs = 4000;
 
       if (textEl) {
         textEl.textContent = item.transcript;
